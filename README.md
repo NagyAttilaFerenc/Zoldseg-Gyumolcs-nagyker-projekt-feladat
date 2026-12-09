@@ -1,11 +1,11 @@
 <div align="center">
   
-  # Zöldség-gyümölcs nagyker mükődését elősegítő webes alkalmazas (Minta feladat)
+  # Zöldség-gyümölcs nagyker mükődését elősegítő webes alkalmazas 
   
 </div>
 <div align="left">
   
-## asd
+## Minta projekt feladat
 
 </div>
 
